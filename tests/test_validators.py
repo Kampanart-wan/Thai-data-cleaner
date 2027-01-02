@@ -1,4 +1,5 @@
-﻿import pandas as pd
+import pandas as pd
+
 from src.validators import find_exact_duplicates, is_missing, normalize_whitespace
 
 
